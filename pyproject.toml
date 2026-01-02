@@ -1,0 +1,64 @@
+[project]
+name = "beatified"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.5.1",
+    "black>=25.12.0",
+    "mypy>=1.19.1",
+    "ruff>=0.14.10",
+    "python-dotenv>=1.2.1",
+    "pytest>=9.0.2",
+]
+
+
+[tool.mypy]
+exclude = '.*models/metrics.*|\.git|\.venv'
+ignore_missing_imports = true
+check_untyped_defs = true
+
+
+[tool.ruff]
+target-version = "py313"
+line-length = 140
+lint.extend-select = ["I", "ARG"]  # enable import sorting check (isort equivalent) and unused arguments
+lint.ignore = [
+    "E501",  # optionally ignore line length if Black handles it
+    "F401",
+    "F403"
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "ARG001", "ARG002", "ARG005"]
+
+[tool.ruff.format]
+# Don't let ruff format files - Black will handle it.
+exclude = ["*"]
+
+[tool.black]
+line-length = 140
+target-version = ['py313']
+include = '\.pyi?$'
+exclude = '''
+
+(
+  /(
+      \.eggs         # exclude a few common directories in the
+    | \.git          # root of the project
+    | \.hg
+    | \.mypy_cache
+    | \.tox
+    | \.venv
+    | _build
+    | buck-out
+    | build
+    | dist
+  )/
+)
+'''

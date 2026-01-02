@@ -1,0 +1,51 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run",
+            "type": "shell",
+            "command": "uv run python app/main.py",
+            "problemMatcher": [
+                "$func-watch"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Check commit-hooks",
+            "type": "shell",
+            "command": "uv run pre-commit run --all-files",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Check types",
+            "type": "shell",
+            "command": "uv run mypy .",
+            "problemMatcher": []
+        },
+        {
+            "label": "Setup",
+            "type": "shell",
+            "command": "./setup",
+            "problemMatcher": []
+        },
+        {
+            "label": "Setup Git Hooks",
+            "type": "shell",
+            "command": "./setup-hooks",
+            "problemMatcher": []
+        },
+        {
+            "label": "Check tests",
+            "type": "shell",
+            "command": "uv run pytest",
+            "problemMatcher": []
+        },
+    ]
+}

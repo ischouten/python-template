@@ -1,0 +1,35 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.testing.pytestArgs": [
+        "tests",
+        "-vv"
+    ],
+    "black-formatter.args": [
+        "--line-length",
+        "140"
+    ],
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false,
+    "[python]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true,
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "ms-python.black-formatter",
+    },
+    "files.insertFinalNewline": true,
+    "search.exclude": {
+        "**/.idea": true,
+        "**/.vscode": true,
+        "**/var": true,
+        "**/res": true,
+        ".gitignore": true,
+        "Pipfile": true,
+        "Pipfile.lock": true,
+        "**/__*__": true,
+        "**/.*_cache": true,
+        "**/.venv": true
+    },
+    "python-envs.pythonProjects": [],
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+}

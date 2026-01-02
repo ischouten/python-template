@@ -1,0 +1,6 @@
+#!/bin/bash
+echo "Installing all git hooks..."
+set -euo pipefail
+uv run pre-commit install --install-hooks --hook-type pre-commit --hook-type commit-msg --hook-type prepare-commit-msg --overwrite
+echo "Git hooks installed"
+echo "Done!"
