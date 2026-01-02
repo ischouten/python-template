@@ -125,3 +125,4 @@ local.settings.json
 **/__queuestorage__
 
 requirements*.txt
+**/.DS_Store

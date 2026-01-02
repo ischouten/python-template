@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "console": "integratedTerminal",
+    "configurations": [
+        {
+            "name": "Python",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/app/main.py",
+            "args": [
+                "app"
+            ],
+            "envFile": "${workspaceFolder}/.env",
+            "jinja": true,
+            "justMyCode": true
+        },
+    ],
+}
